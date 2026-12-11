@@ -1,0 +1,29 @@
+root = true
+
+[*]
+# 基础缩进
+indent_style = tab
+indent_size = 4
+
+# 换行符统一用 LF
+end_of_line = lf
+
+# 编码
+charset = utf-8
+
+# 清理行尾空格
+trim_trailing_whitespace = true
+
+# 文件末尾加空行 适配 POSIX 标准
+insert_final_newline = true
+
+# 最大行宽
+max_line_length = 150
+
+[Makefile]
+# Makefile 必须用 Tab，覆盖全局规则
+indent_style = tab
+
+[*.md]
+# Markdown 文件可以保留行尾空格（用于换行）
+trim_trailing_whitespace = false

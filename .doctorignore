@@ -1,0 +1,3 @@
+# doctor 函数级排除（路径正则::函数名正则）：只放"评估过、确属固有复杂度"的条目
+meshion/request.go::^Select$ # 迭代器本体+硬截止补发，内联/外提两轮评估后定形，comp 10 即真实复杂度
+cluster/skynetcluster/codec.go::^packOne$ # 编码任意 Lua 值的扁平 type switch，拆=双重分派换指标
